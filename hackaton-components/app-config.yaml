@@ -1,0 +1,33 @@
+eitri-apps:
+- path: ./hackaton-components-home
+  workspace: hackaton-components-home
+  alias: home
+  focus: true
+  shared: false
+- path: ./hackaton-components-checkout
+  workspace: hackaton-components-checkout
+  alias: checkout
+  focus: false
+  shared: false
+- path: ./hackaton-components-shared
+  workspace: hackaton-components-shared
+  alias: shared
+  focus: false
+  shared: true
+- path: ./hackaton-components-cart
+  workspace: hackaton-components-cart
+  alias: cart
+  focus: false
+  shared: false
+- path: ./hackaton-components-pdp
+  workspace: hackaton-components-pdp
+  alias: pdp
+  focus: false
+  shared: false
+- path: ./hackaton-components-account
+  workspace: hackaton-components-account
+  alias: account
+  focus: false
+  shared: false
+application-id: 0506e61d-e97b-4785-bb2e-61be2b510f2d
+check-js: false

@@ -1,0 +1,22 @@
+# Dependências
+node_modules/
+dist/
+target/
+
+# Workspaces / build Eitri
+.workspaces
+.release
+
+# Logs
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.idea/
+.vscode/
+
+# Config local do Claude Code
+.claude/settings.local.json
